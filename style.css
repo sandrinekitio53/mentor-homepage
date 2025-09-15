@@ -1,0 +1,202 @@
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+.container{
+    width: 1300px;   
+    padding: 5%;
+    position: relative;
+    /* z-index: 1000; */
+}
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+nav{
+    justify-content: space-between;
+    display: flex;
+    /* align-items: center; */
+}
+.navbar a{
+   text-decoration: none;
+   color: hsl(236, 13%, 42%);
+}
+.navbar li{
+    list-style: none;
+    text-transform: capitalize;
+    display: inline-block;
+    font-size: 24px;
+    border-radius: 4px;
+    margin: 0 10px;
+    padding: 10px;
+    /* width: 70%;
+    max-width: 300px; */
+}
+.close,.menu img{
+    width: 30px;
+    height: 30px;
+}
+.menu,.close{
+    font-size: 32px;
+    color: rgb(218, 200, 200);
+    cursor: pointer;
+    display: none;
+}
+section{
+    margin-top: 30px;
+}
+.content{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    width: 100%;
+    gap: 50px;
+}
+.con1{
+    width: 850px;
+}
+.con1 img{
+    width: 100%;
+}
+.con1-text{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    width: 100%;
+    gap: 0px;
+    margin: auto;
+}
+.con1-text h1{
+    font-size: 56px;
+    text-transform: capitalize;
+}
+.newcon p{
+    font-size: 24px;
+    margin-top: 30px;
+    color:  hsl(236, 13%, 42%);
+}
+.newcon button{
+    width: 150px;
+    height: 44px ;
+    border: none;
+    background: hsl(5, 85%, 63%);
+    font-size: 18px;
+    font-weight: bold;
+    color: black;
+    letter-spacing: 2px;
+}
+.newcon button:hover{
+    background: hsl(240, 100%, 5%);
+    color: white;
+    cursor: pointer;
+}
+.con2{
+    border: 2px solid black;
+    padding: 10px 20px ;
+     background: hsl(240, 100%, 5%);
+}
+.con2 h1{
+    color:  hsl(35, 77%, 62%);
+    font-size: 54px;
+    margin: 3px auto;
+}
+.ptext h2{
+    color:  hsl(36, 100%, 99%);
+    text-transform: capitalize;
+}
+.ptext h2:hover{
+    color:  hsl(35, 77%, 62%);
+    cursor: pointer;
+}
+.ptext p{
+    color: hsl(233, 8%, 79%);
+    font-size: 18px;
+}
+.ptext{
+    margin: 40px auto;
+}
+.grids{
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    width: 100%;
+    gap: 20px;
+}
+.pgrid{
+   display: flex;
+   justify-content: center;
+   gap: 30px;
+    align-items: center;
+}
+.pgrid img{
+    width: 25%;
+}
+.gridtxt .pg{
+    font-size: 32px;
+    color: hsl(5, 67%, 58%);
+    font-weight: bolder;
+    margin-bottom: 15px;
+}
+.gridtxt .p1{
+    text-transform: capitalize;
+    font-weight: bold;
+    color: black;
+    font-size: 20px;
+    margin: -5px auto;
+}
+.gridtxt .pc{
+    color: hsl(236, 13%, 42%);
+    font-size: 19px;
+}
+.gridtxt .p1:hover,.navbar a:hover{
+    cursor: pointer;
+     color: hsl(5, 67%, 58%);
+}
+
+@media(max-width:375px){
+    .container{
+        width: 50%;
+    }
+    .content,.con1-text,.grids{
+          display: grid;
+    grid-template-columns: repeat(1,1fr);
+    }
+    .gridtxt{
+        width: 400px;
+    }
+    .pgrid img{
+        width: 20%;
+    }
+    .header{
+        width: 800px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .navs{
+        display: none;
+        background: white;
+    }
+    .navs li{
+        display: block;
+        margin-right: -80px;
+         margin: 0 10px;
+         padding: 10px;
+    }
+    .menu{
+        display: block;
+        z-index: 1000;
+        cursor: pointer;
+    }
+
+    .close{
+        display: block;
+        margin-bottom: 20px;
+        margin-left: 100px;
+         /* position: absolute; */
+        top: 20px;
+        z-index: 10001;
+        right: 0px;
+    }
+
+}
